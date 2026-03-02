@@ -1,0 +1,30 @@
+{
+  "query": "SELECT id, name FROM teams WHERE league = '日职联';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MhcAVCyWCWpzaX.e0b37187a428 --database Xcm2dGnw5MAB8DAgQXcCnr --execute SELECT id, name FROM teams WHERE league = '日职联';",
+  "rows": [
+    {
+      "id": "60104",
+      "name": "横滨水手"
+    },
+    {
+      "id": "60105",
+      "name": "神户胜利船"
+    },
+    {
+      "id": "60106",
+      "name": "浦和红钻"
+    },
+    {
+      "id": "60107",
+      "name": "川崎前锋"
+    },
+    {
+      "id": "60108",
+      "name": "鹿岛鹿角"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\n60104\t横滨水手\n60105\t神户胜利船\n60106\t浦和红钻\n60107\t川崎前锋\n60108\t鹿岛鹿角\n",
+  "stderr": "",
+  "execution_time_ms": 1631
+}

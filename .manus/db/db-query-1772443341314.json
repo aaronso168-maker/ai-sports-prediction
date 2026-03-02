@@ -1,0 +1,22 @@
+{
+  "query": "SELECT t.id, t.name FROM teams t JOIN matches m ON (t.id = m.awayTeamId OR t.id = m.homeTeamId) WHERE m.league = '日职联' GROUP BY t.id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MhcAVCyWCWpzaX.e0b37187a428 --database Xcm2dGnw5MAB8DAgQXcCnr --execute SELECT t.id, t.name FROM teams t JOIN matches m ON (t.id = m.awayTeamId OR t.id = m.homeTeamId) WHERE m.league = '日职联' GROUP BY t.id;",
+  "rows": [
+    {
+      "id": "60105",
+      "name": "神户胜利船"
+    },
+    {
+      "id": "60108",
+      "name": "鹿岛鹿角"
+    },
+    {
+      "id": "60104",
+      "name": "横滨水手"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\n60105\t神户胜利船\n60108\t鹿岛鹿角\n60104\t横滨水手\n",
+  "stderr": "",
+  "execution_time_ms": 1652
+}

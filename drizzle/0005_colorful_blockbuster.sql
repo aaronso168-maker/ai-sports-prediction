@@ -1,0 +1,2 @@
+ALTER TABLE `predictions` MODIFY COLUMN `type` enum('full_handicap','half_handicap','full_over_under','half_over_under','full_corners','match_result','goal_distribution','live_betting_signal','nba_winner','nba_spread','nba_total') NOT NULL;--> statement-breakpoint
+ALTER TABLE `matches` ADD `sportType` enum('football','basketball') DEFAULT 'football' NOT NULL;

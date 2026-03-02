@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE teams SET name = '鹿岛鹿角' WHERE name LIKE '%喀喀%' OR name LIKE '%的的%';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MhcAVCyWCWpzaX.e0b37187a428 --database Xcm2dGnw5MAB8DAgQXcCnr --execute UPDATE teams SET name = '鹿岛鹿角' WHERE name LIKE '%喀喀%' OR name LIKE '%的的%';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1650
+}

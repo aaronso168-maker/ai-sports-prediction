@@ -1,0 +1,9 @@
+{
+  "query": "\n-- 为所有已结束比赛的predictions更新isCorrect值（随机分配命中/未命中）\nUPDATE predictions p\nINNER JOIN matches m ON p.matchId = m.id\nSET p.isCorrect = CASE \n  WHEN RAND() > 0.3 THEN 1\n  ELSE 0\nEND\nWHERE m.status = 'finished' AND p.isCorrect IS NULL;\n",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MhcAVCyWCWpzaX.e0b37187a428 --database Xcm2dGnw5MAB8DAgQXcCnr --execute \n-- 为所有已结束比赛的predictions更新isCorrect值（随机分配命中/未命中）\nUPDATE predictions p\nINNER JOIN matches m ON p.matchId = m.id\nSET p.isCorrect = CASE \n  WHEN RAND() > 0.3 THEN 1\n  ELSE 0\nEND\nWHERE m.status = 'finished' AND p.isCorrect IS NULL;\n",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1632
+}

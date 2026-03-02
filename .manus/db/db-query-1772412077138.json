@@ -1,0 +1,21 @@
+{
+  "query": "SELECT m.id, m.league, m.sportType, m.status, DATE_FORMAT(m.matchDate, '%Y-%m-%d %H:%i') as matchDate, m.homeScore, m.awayScore, t1.name as homeTeam, t2.name as awayTeam FROM `matches` m LEFT JOIN teams t1 ON m.homeTeamId = t1.id LEFT JOIN teams t2 ON m.awayTeamId = t2.id ORDER BY m.matchDate DESC;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway04.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4MhcAVCyWCWpzaX.e0b37187a428 --database Xcm2dGnw5MAB8DAgQXcCnr --execute SELECT m.id, m.league, m.sportType, m.status, DATE_FORMAT(m.matchDate, '%Y-%m-%d %H:%i') as matchDate, m.homeScore, m.awayScore, t1.name as homeTeam, t2.name as awayTeam FROM `matches` m LEFT JOIN teams t1 ON m.homeTeamId = t1.id LEFT JOIN teams t2 ON m.awayTeamId = t2.id ORDER BY m.matchDate DESC;",
+  "rows": [
+    {
+      "id": "1",
+      "league": "English Premier League",
+      "sportType": "football",
+      "status": "upcoming",
+      "matchDate": "2026-03-01 21:30",
+      "homeScore": "0",
+      "awayScore": "0",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Chelsea"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tleague\tsportType\tstatus\tmatchDate\thomeScore\tawayScore\thomeTeam\tawayTeam\n1\tEnglish Premier League\tfootball\tupcoming\t2026-03-01 21:30\t0\t0\tArsenal\tChelsea\n",
+  "stderr": "",
+  "execution_time_ms": 1542
+}
